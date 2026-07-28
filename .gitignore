@@ -1,0 +1,26 @@
+# Raw and intermediate data (too large / restricted for git)
+data/
+results/
+ref/
+*.bam
+*.bai
+*.fastq.gz
+*.fq.gz
+*.vcf.gz
+*.vcf.gz.tbi
+*.bw
+*.rds
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
