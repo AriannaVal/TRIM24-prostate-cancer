@@ -4,11 +4,6 @@ Code and analysis pipelines accompanying the manuscript
 **"TRIM24 degradation counteracts adaptation to androgen receptor inhibition
 in prostate cancer"** (under review).
 
-> **Status:** repository scaffold generated from the Supplementary Methods.
-> Fill in the `[placeholders]` below (authors, DOI, contact) and drop
-> your actual analysis code into the corresponding `scripts/` subfolder —
-> the files currently there are documented templates, not the final code.
-
 ## Overview
 
 This repository accompanies a study on TRIM24 as a driver of castration
