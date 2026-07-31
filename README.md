@@ -52,10 +52,6 @@ accessions (currently private; scheduled public release **1 April 2027**):
 | [GSE267346](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267346) | scRNA-seq | 17 |
 | [GSE287632](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE287632) | ChIP-seq | — |
 
-ChIP-seq input control data were reused from a previous study
-([GSE252897](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252897)) —
-see Methods.
-
 Whole-exome sequencing of the LuCaP147-HS and LuCaP147-CR PDX models is
 deposited in NCBI SRA under BioProject
 [PRJNA1213694](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1213694)
@@ -85,9 +81,21 @@ deposited in NCBI SRA under BioProject
 
 If you use this code, please cite:
 
-> [Authors]. TRIM24 degradation counteracts adaptation to androgen receptor
-> inhibition in prostate cancer. [Journal] ([year]).
+> Bossi D, Vallerga A, Salfi G, Formaggio N, Ceserani V, Zhang J,
+> Bernasocchi T, Rinaldi A, Bubendorf L, Mosole S, Corey E, Bolis M,
+> Pecoraro M, Geiger R, Karthaus WR, Barizzi J, Pereira Mestre R, Wang J,
+> Theurillat J-P. TRIM24 degradation counteracts adaptation to androgen
+> receptor inhibition in prostate cancer. [Journal] ([year]).
+
+Preprint: [bioRxiv 2025.08.21.671529](https://doi.org/10.1101/2025.08.21.671529)
 
 ## Contact
 
-[Corresponding author name, email]
+Corresponding authors:
+
+- **Jean-Philippe Theurillat** — Institute of Oncology Research (IOR),
+  Bellinzona, Switzerland — jean-philippe.theurillat@ior.usi.ch
+- **Jichang Zhang** — Institute of Oncology Research (IOR), Bellinzona,
+  Switzerland — jichang.zhang@ior.usi.ch
+- **Arianna Vallerga** — Istituto di Ricerche Farmacologiche Mario Negri
+  IRCCS, Milan, Italy — arianna.vallerga@marionegri.it
