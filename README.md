@@ -6,22 +6,22 @@ in prostate cancer"** (under review).
 
 ## Overview
 
-This repository accompanies a study on TRIM24 as a driver of castration
-resistance and lineage plasticity in prostate cancer, combining:
+This repository contains the computational analyses for a study on TRIM24 as a
+driver of castration resistance and lineage plasticity in prostate cancer:
 
-- Functional assays in prostate cancer cell lines (colony formation,
-  transwell invasion, scratch-wound) with TRIM24 knockdown (shRNA) and
-  degradation (dTRIM24-1, dTRIM24-2 PROTACs)
-- Bulk RNA-seq and ChIP-seq (H3K27ac, TRIM24, AR, STAT3, AR-V7) profiling
-- Single-cell RNA-seq of PDX models (LuCaP-147 HS/CR) with human/mouse
-  species discrimination
-- Whole-exome sequencing of matched PDX pairs
-- Clinical correlations (SU2C cohort survival analysis, TMA
-  immunohistochemistry, IOSI de novo metastatic cohort)
+- Bulk RNA-seq: STAR alignment, DESeq2 differential expression, GSEA
+- ChIP-seq (H3K27ac, TRIM24, AR, STAT3, AR-V7): peak calling, motif
+  enrichment, differential binding
+- Single-cell RNA-seq of PDX models (LuCaP-147 HS/CR): human/mouse species
+  discrimination, integration, cell-state and pathway scoring
+- Whole-exome sequencing of matched PDX pairs: PDX-aware alignment and
+  somatic variant calling
+- Clinical cohort analyses: TRIM24 activity signature (ssGSEA), survival
+  modelling, and correlation with mutations and copy-number alterations
 
-Full experimental and computational details are in
+Methods are described in
 [`docs/Computational_Methods.md`](docs/Computational_Methods.md). Wet-lab
-protocols are described in the Supplementary Information of the paper.
+protocols are in the Supplementary Information of the paper.
 
 ## Repository structure
 
