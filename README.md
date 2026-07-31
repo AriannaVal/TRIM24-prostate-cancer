@@ -88,8 +88,6 @@ If you use this code, please cite:
 > Theurillat J-P. TRIM24 degradation counteracts adaptation to androgen
 > receptor inhibition in prostate cancer. [Journal] ([year]).
 
-Preprint: [bioRxiv 2025.08.21.671529](https://doi.org/10.1101/2025.08.21.671529)
-
 ## Contact
 
 Corresponding authors:
