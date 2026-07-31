@@ -78,16 +78,6 @@ deposited in NCBI SRA under BioProject
 3. Replace the placeholder paths (`data/`, sample sheets, reference genome
    paths) with your local paths before running.
 
-## Citation
-
-If you use this code, please cite:
-
-> Bossi D, Vallerga A, Salfi G, Formaggio N, Ceserani V, Zhang J,
-> Bernasocchi T, Rinaldi A, Bubendorf L, Mosole S, Corey E, Bolis M,
-> Pecoraro M, Geiger R, Karthaus WR, Barizzi J, Pereira Mestre R, Wang J,
-> Theurillat J-P. TRIM24 degradation counteracts adaptation to androgen
-> receptor inhibition in prostate cancer. [Journal] ([year]).
-
 ## Contact
 
 Corresponding authors:
