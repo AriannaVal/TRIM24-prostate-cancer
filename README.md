@@ -20,14 +20,15 @@ resistance and lineage plasticity in prostate cancer, combining:
   immunohistochemistry, IOSI de novo metastatic cohort)
 
 Full experimental and computational details are in
-[`docs/Supplementary_Methods.md`](docs/Supplementary_Methods.md).
+[`docs/Computational_Methods.md`](docs/Computational_Methods.md). Wet-lab
+protocols are described in the Supplementary Information of the paper.
 
 ## Repository structure
 
 ```
 TRIM24-prostate-cancer/
 ├── docs/
-│   └── Supplementary_Methods.md      # full methods text from the manuscript
+│   └── Computational_Methods.md      # computational methods from the paper
 ├── scripts/
 │   ├── rnaseq/                       # STAR alignment, DESeq2, GSEA
 │   ├── chipseq/                      # nf-core/chipseq, MACS3, HOMER, edgeR
@@ -72,8 +73,8 @@ deposited in NCBI SRA under BioProject
 1. Create a conda/R environment from `requirements.txt` / `environment_r.yml`.
 2. Each `scripts/<analysis>/` folder contains numbered scripts intended to be
    run in order; see comments at the top of each file for expected inputs
-   and outputs, mirroring the corresponding section of the Supplementary
-   Methods.
+   and outputs, mirroring the corresponding section of
+   `docs/Computational_Methods.md`.
 3. Replace the placeholder paths (`data/`, sample sheets, reference genome
    paths) with your local paths before running.
 
