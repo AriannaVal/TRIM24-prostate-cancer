@@ -16,8 +16,8 @@ driver of castration resistance and lineage plasticity in prostate cancer:
   discrimination, integration, cell-state and pathway scoring
 - Whole-exome sequencing of matched PDX pairs: PDX-aware alignment and
   somatic variant calling
-- Clinical cohort analyses: TRIM24 activity signature (ssGSEA), survival
-  modelling, and correlation with mutations and copy-number alterations
+- Clinical cohort analyses: TRIM24 activity signature (ssGSEA) and survival
+  modelling
 
 Methods are described in
 [`docs/Computational_Methods.md`](docs/Computational_Methods.md). Wet-lab
@@ -34,8 +34,7 @@ TRIM24-prostate-cancer/
 │   ├── chipseq/                      # nf-core/chipseq, MACS3, HOMER, edgeR
 │   ├── scrnaseq/                     # Seurat integration, SingleR, MAGIC, MAST
 │   ├── wes/                          # PDX alignment, GATK Mutect2, ANNOVAR
-│   ├── survival_and_signatures/      # ssGSEA, Kaplan-Meier, Cox, NTP radar plots
-│   └── genomic_correlations/         # mutation/CNA vs. signature correlations
+│   └── survival_and_signatures/      # ssGSEA, Kaplan-Meier, Cox, NTP subtyping
 ├── requirements.txt                  # Python dependencies
 ├── environment_r.yml                 # R/Bioconductor dependencies
 └── LICENSE
