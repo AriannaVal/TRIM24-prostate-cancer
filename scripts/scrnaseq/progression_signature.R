@@ -6,9 +6,9 @@
 # Differential expression between relapse and pre-castration defines the
 # progression signature used throughout the paper (top 200 genes by log2FC).
 #
-# Input: human compartments produced by the pipeline (00_pipeline.R); the
+# Input: human compartments produced by the pipeline (pipeline.R); the
 # pre-castration dataset is processed in the same way as the others.
-# Output: results/scrnaseq/progression_signature.txt, read by 05_downstream_scoring.R
+# Output: results/scrnaseq/progression_signature.txt, read by downstream_scoring.R
 # -----------------------------------------------------------------------------
 
 library(Seurat)
@@ -26,7 +26,7 @@ hs.residual <- readRDS("results/scrnaseq/residual/residual_human.rds")
 hs.regrowth <- readRDS("results/scrnaseq/regrowth/regrowth_human.rds")
 
 # cells are prefixed with the treatment arm when the objects are merged
-# (see 01_residual.R / 02_regrowth.R), so the vehicle cells can be selected
+# (see residual.R / regrowth.R), so the vehicle cells can be selected
 # by name
 vehicle_cells <- function(seu) grep("^vehicle", colnames(seu), value = TRUE)
 
