@@ -1,7 +1,7 @@
 # -----------------------------------------------------------------------------
 # Downstream analysis of the human tumour compartment
 #
-# For each experiment processed by 01_*.R … 04_*.R:
+# For each experiment processed by the per-experiment scripts:
 #   - gene annotation (Ensembl -> symbol / Entrez)
 #   - MAGIC imputation, used for feature-level visualisation only
 #   - module scores for the hallmark pathways followed in the paper and for the
