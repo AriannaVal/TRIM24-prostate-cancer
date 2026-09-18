@@ -1,11 +1,11 @@
 # -----------------------------------------------------------------------------
 # LNCaP residual disease under enzalutamide: control vs ENZA
 #
-# Runs the shared pipeline (00_pipeline.R) and splits the object into the human
+# Runs the shared pipeline (pipeline.R) and splits the object into the human
 # tumour and the mouse stromal compartment.
 # -----------------------------------------------------------------------------
 
-source("scripts/scrnaseq/00_pipeline.R")
+source("scripts/scrnaseq/pipeline.R")
 
 h5_dir <- "data/scrnaseq/enza"
 outdir <- "results/scrnaseq/enza"
