@@ -1,11 +1,11 @@
 # -----------------------------------------------------------------------------
 # LNCaP tumours at relapse (regrowth): vehicle vs dTRIM24-1
 #
-# Runs the shared pipeline (00_pipeline.R) and splits the object into the human
+# Runs the shared pipeline (pipeline.R) and splits the object into the human
 # tumour and the mouse stromal compartment.
 # -----------------------------------------------------------------------------
 
-source("scripts/scrnaseq/00_pipeline.R")
+source("scripts/scrnaseq/pipeline.R")
 
 h5_dir <- "data/scrnaseq/regrowth"
 outdir <- "results/scrnaseq/regrowth"
