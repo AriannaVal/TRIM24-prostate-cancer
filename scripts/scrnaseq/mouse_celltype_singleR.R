@@ -2,7 +2,7 @@
 # Reference-based cell type annotation of the mouse (stromal / immune)
 # compartment
 #
-# The clusters assigned to the mouse compartment by 01_*.R … 04_*.R are
+# The clusters assigned to the mouse compartment by the per-experiment scripts are
 # annotated with SingleR against two built-in references, both at the level of
 # single cells and of whole clusters. Cluster-level labels are the ones used to
 # describe the tumour microenvironment.
