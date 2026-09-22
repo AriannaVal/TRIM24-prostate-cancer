@@ -1,13 +1,15 @@
 # TRIM24 in Castration-Resistant Prostate Cancer
 
-Code and analysis pipelines accompanying the manuscript
+Analysis scripts documenting the principal computational workflows accompanying
+the manuscript
 **"TRIM24 degradation counteracts adaptation to androgen receptor inhibition
 in prostate cancer"** (under review).
 
 ## Overview
 
-This repository contains the computational analyses for a study on TRIM24 as a
-driver of castration resistance and lineage plasticity in prostate cancer:
+This repository contains the principal computational analysis scripts for a
+study on TRIM24 as a driver of castration resistance and lineage plasticity in
+prostate cancer:
 
 - Bulk RNA-seq: STAR alignment, DESeq2 differential expression, GSEA
 - ChIP-seq (H3K27ac, TRIM24, AR, STAT3, AR-V7): peak calling, motif
@@ -19,24 +21,18 @@ driver of castration resistance and lineage plasticity in prostate cancer:
 - Clinical cohort analyses: TRIM24 activity signature (ssGSEA) and survival
   modelling
 
-Methods are described in
-[`docs/Computational_Methods.md`](docs/Computational_Methods.md). Wet-lab
-protocols are in the Supplementary Information of the paper.
+Experimental and computational methods are described in the manuscript.
 
 ## Repository structure
 
 ```
 TRIM24-prostate-cancer/
-├── docs/
-│   └── Computational_Methods.md      # computational methods from the paper
 ├── scripts/
 │   ├── rnaseq/                       # STAR alignment, DESeq2, GSEA
 │   ├── chipseq/                      # nf-core/chipseq, MACS3, HOMER, edgeR
 │   ├── scrnaseq/                     # Seurat integration, SingleR, MAGIC, MAST
 │   ├── wes/                          # PDX alignment, GATK Mutect2, ANNOVAR
 │   └── survival_and_signatures/      # ssGSEA, Kaplan-Meier, Cox, NTP subtyping
-├── requirements.txt                  # Python dependencies
-├── environment_r.yml                 # R/Bioconductor dependencies
 └── LICENSE
 ```
 
@@ -70,8 +66,7 @@ deposited in NCBI SRA under BioProject
 ## Code availability / how to use this repo
 
 1. See the comments at the top of each script for the expected inputs and
-   outputs, mirroring the corresponding section of
-   `docs/Computational_Methods.md`.
+   outputs and the corresponding section of the manuscript Methods.
 2. Replace the placeholder paths (`data/`, sample sheets, reference genome
    paths) with your local paths before running.
 
