@@ -1,16 +1,19 @@
 #!/usr/bin/env bash
 # Motif enrichment in ChIP-seq peaks
-# Mirrors: "Motif analysis in ChIP-seq peaks" (HOMER findMotifsGenome.pl, 500bp window, GRCh38)
+# HOMER findMotifsGenome.pl, 500 bp window centred on each region, GRCh38
+# Input: BED files of the regions of interest, obtained by merging the MACS3
+# narrowPeak intervals of the biological replicates of each condition with
+# GenomicRanges::reduce
 set -euo pipefail
 
-PEAK_DIR="results/chipseq/nfcore_chipseq/bwa/merged_library/macs2/narrowPeak"
-GENOME="GRCh38"
+BED_DIR="data/chipseq/consensus_peaks"
+GENOME="hg38"
 OUT_DIR="results/chipseq/homer_motifs"
 mkdir -p "$OUT_DIR"
 
-for peak in "$PEAK_DIR"/*.narrowPeak; do
-  sample=$(basename "$peak" .narrowPeak)
-  findMotifsGenome.pl "$peak" "$GENOME" "$OUT_DIR/$sample" \
+for bed in "$BED_DIR"/*.bed; do
+  sample=$(basename "$bed" .bed)
+  findMotifsGenome.pl "$bed" "$GENOME" "$OUT_DIR/$sample" \
     -size 500 \
-    -p 8
+    -p 20
 done
