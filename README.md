@@ -69,11 +69,10 @@ deposited in NCBI SRA under BioProject
 
 ## Code availability / how to use this repo
 
-1. Create a conda/R environment from `requirements.txt` / `environment_r.yml`.
-2. See the comments at the top of each script for the expected inputs and
+1. See the comments at the top of each script for the expected inputs and
    outputs, mirroring the corresponding section of
    `docs/Computational_Methods.md`.
-3. Replace the placeholder paths (`data/`, sample sheets, reference genome
+2. Replace the placeholder paths (`data/`, sample sheets, reference genome
    paths) with your local paths before running.
 
 ## Contact
